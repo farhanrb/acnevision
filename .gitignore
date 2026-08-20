@@ -1,0 +1,36 @@
+# Model files (terlalu besar, dihosting di HF Hub)
+*.keras
+*.h5
+*.hdf5
+*.pb
+models/
+
+# Notebooks
+*.ipynb
+
+# Diagram/images
+*.jpg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Utility scripts (tidak dibutuhkan untuk deployment)
+diagnose_model.py
+read_notebook.py
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+Pillow
+numpy
+pandas
+plotly
+opencv-python-headless
+huggingface_hub
